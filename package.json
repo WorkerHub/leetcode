@@ -25,5 +25,5 @@
     "vitest": "^4.1.8",
     "wrangler": "^4.97.0"
   },
-  "packageManager": "pnpm@11.29.1"
+  "packageManager": "pnpm@12.29.0"
 }
